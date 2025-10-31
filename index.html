@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mathematics Learning Resources</title>
+    <style>
+      body {
+        font-family: "Segoe UI", system-ui, sans-serif;
+        line-height: 1.6;
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 20px;
+        background: #f8fafc;
+        color: #1e293b;
+      }
+      h1 {
+        color: #1e40af;
+        text-align: center;
+        margin-bottom: 2rem;
+      }
+      .resources {
+        display: grid;
+        gap: 20px;
+      }
+      .card {
+        background: white;
+        border-radius: 12px;
+        padding: 24px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        transition: transform 0.2s, box-shadow 0.2s;
+      }
+      .card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+      .card h2 {
+        margin-top: 0;
+        color: #2563eb;
+      }
+      .card p {
+        color: #475569;
+        margin-bottom: 1.5rem;
+      }
+      .card a {
+        display: inline-block;
+        background: #2563eb;
+        color: white;
+        text-decoration: none;
+        padding: 10px 20px;
+        border-radius: 6px;
+        transition: background-color 0.2s;
+      }
+      .card a:hover {
+        background: #1e40af;
+      }
+      .features {
+        list-style: none;
+        padding: 0;
+        margin: 1rem 0;
+        color: #475569;
+        font-size: 0.95rem;
+      }
+      .features li {
+        margin: 0.5rem 0;
+        padding-left: 1.5rem;
+        position: relative;
+      }
+      .features li::before {
+        content: "•";
+        color: #2563eb;
+        font-weight: bold;
+        position: absolute;
+        left: 0;
+      }
+      footer {
+        text-align: center;
+        margin-top: 3rem;
+        padding-top: 1rem;
+        border-top: 1px solid #e2e8f0;
+        color: #64748b;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Mathematics Learning Resources</h1>
+
+    <div class="resources">
+      <div class="card">
+        <h2>NCERT Algebra Topics (Class 8-12)</h2>
+        <p>
+          Track your progress through NCERT Algebra topics from Class 8 to 12.
+          Mark topics as completed as you learn them.
+        </p>
+        <ul class="features">
+          <li>Interactive topic checklist with progress tracking</li>
+          <li>Complete coverage of Class 8-12 Algebra syllabus</li>
+          <li>Progress saves automatically in your browser</li>
+          <li>Mark/unmark all topics with one click</li>
+        </ul>
+        <a href="algebra_ncert_topics.html">Open Algebra Topics →</a>
+      </div>
+
+      <div class="card">
+        <h2>Tables and Powers Practice (1-20)</h2>
+        <p>
+          Learn and practice multiplication tables and powers for numbers 1 to
+          20 with interactive exercises.
+        </p>
+        <ul class="features">
+          <li>Learn mode with hide/show answers</li>
+          <li>Practice mode with instant feedback</li>
+          <li>Multiplication tables up to 20</li>
+          <li>Powers and exponents practice</li>
+        </ul>
+        <a href="tables_and_powers.html">Start Practice →</a>
+      </div>
+
+      <div class="card">
+        <h2>Mathematics Topics in AI</h2>
+        <p>
+          Explore how each mathematics topic from Class 8-12 is used in
+          Artificial Intelligence and Machine Learning.
+        </p>
+        <ul class="features">
+          <li>Importance rating for each topic in AI</li>
+          <li>Detailed explanations of AI applications</li>
+          <li>Class-wise organization</li>
+          <li>Focus areas in ML, Deep Learning, and more</li>
+        </ul>
+        <a href="math_in_ai_new.html">Explore AI Applications →</a>
+      </div>
+    </div>
+
+    <footer>
+      Click any resource above to begin learning. Your progress will be saved in
+      your browser.
+    </footer>
+  </body>
+</html>

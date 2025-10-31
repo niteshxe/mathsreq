@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ALGEBRA (NCERT) — Click to mark green</title>
+    <style>
+      :root {
+        font-family: Segoe UI, Roboto, Arial, sans-serif;
+        color: #111;
+      }
+      body {
+        max-width: 980px;
+        margin: 36px auto;
+        padding: 20px;
+      }
+      h1 {
+        margin-bottom: 8px;
+      }
+      .controls {
+        margin: 12px 0 20px;
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      button {
+        background: #0b63c6;
+        color: #fff;
+        border: 0;
+        padding: 8px 12px;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      button.secondary {
+        background: #6c757d;
+      }
+      button.danger {
+        background: #c62828;
+      }
+      .meta {
+        margin-left: auto;
+        align-self: center;
+        color: #444;
+      }
+      .class-block {
+        border: 1px solid #eee;
+        padding: 12px;
+        border-radius: 8px;
+        margin-bottom: 14px;
+      }
+      .topics {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 6px;
+      }
+      .topic {
+        padding: 8px 10px;
+        background: #f8f9fb;
+        border-radius: 6px;
+        cursor: pointer;
+        border: 1px solid #e6eefb;
+      }
+      .topic:focus {
+        outline: 3px solid #bfe1ff;
+      }
+      .topic.done {
+        background: #e6f9e6;
+        color: #0b5a0b;
+        border-color: #cdeec9;
+        text-decoration: line-through;
+      }
+      .hint {
+        color: #666;
+        font-size: 0.95rem;
+        margin-bottom: 12px;
+      }
+      footer {
+        margin-top: 18px;
+        color: #666;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>ALGEBRA (NCERT) — Class 8 to 12</h1>
+    <p class="hint">
+      Click any topic to mark it green (done). Progress is saved locally in your
+      browser.
+    </p>
+
+    <div class="controls">
+      <button id="markAll">Mark all</button>
+      <button id="unmarkAll" class="secondary">Unmark all</button>
+      <button id="reset" class="danger">Reset progress</button>
+      <div class="meta">
+        Completed: <strong id="completedCount">0</strong>/<span id="totalCount"
+          >0</span
+        >
+      </div>
+    </div>
+
+    <!-- Class blocks -->
+
+    <div class="class-block" data-class="8">
+      <h2>Class 8</h2>
+      <div class="topics">
+        <div class="topic" tabindex="0" data-id="c8-ch2">
+          Ch 2 Linear Equations in One Variable
+        </div>
+        <div class="topic" tabindex="0" data-id="c8-ch9">
+          Ch 9 Algebraic Expressions & Identities
+        </div>
+        <div class="topic" tabindex="0" data-id="c8-ch12">
+          Ch 12 Factorisation
+        </div>
+        <div class="topic" tabindex="0" data-id="c8-ch14">
+          Ch 14 Exponents & Powers
+        </div>
+        <div class="topic" tabindex="0" data-id="c8-ch15">
+          Ch 15 Introduction to Graphs (linear graphs)
+        </div>
+      </div>
+    </div>
+
+    <div class="class-block" data-class="9">
+      <h2>Class 9</h2>
+      <div class="topics">
+        <div class="topic" tabindex="0" data-id="c9-ch1">
+          Ch 1 Number Systems (surds, rationalisation)
+        </div>
+        <div class="topic" tabindex="0" data-id="c9-ch2">Ch 2 Polynomials</div>
+        <div class="topic" tabindex="0" data-id="c9-ch4">
+          Ch 4 Linear Equations in Two Variables
+        </div>
+        <div class="topic" tabindex="0" data-id="c9-ch14">
+          Ch 14 Statistics (mean/variance formulas)
+        </div>
+        <div class="topic" tabindex="0" data-id="c9-ch15">
+          Ch 15 Probability
+        </div>
+      </div>
+    </div>
+
+    <div class="class-block" data-class="10">
+      <h2>Class 10</h2>
+      <div class="topics">
+        <div class="topic" tabindex="0" data-id="c10-ch3">
+          Ch 3 Pair of Linear Equations in Two Variables
+        </div>
+        <div class="topic" tabindex="0" data-id="c10-ch4">
+          Ch 4 Quadratic Equations
+        </div>
+        <div class="topic" tabindex="0" data-id="c10-ch5">
+          Ch 5 Arithmetic Progressions
+        </div>
+        <div class="topic" tabindex="0" data-id="c10-ch8">
+          Ch 8 Introduction to Trigonometry (identities)
+        </div>
+        <div class="topic" tabindex="0" data-id="c10-ch14">
+          Ch 14 Statistics
+        </div>
+        <div class="topic" tabindex="0" data-id="c10-ch15">
+          Ch 15 Probability
+        </div>
+      </div>
+    </div>
+
+    <div class="class-block" data-class="11">
+      <h2>Class 11</h2>
+      <div class="topics">
+        <div class="topic" tabindex="0" data-id="c11-ch3">
+          Ch 3 Trigonometric Functions (equations & identities)
+        </div>
+        <div class="topic" tabindex="0" data-id="c11-ch4">
+          Ch 4 Principle of Mathematical Induction
+        </div>
+        <div class="topic" tabindex="0" data-id="c11-ch5">
+          Ch 5 Complex Numbers & Quadratic Equations
+        </div>
+        <div class="topic" tabindex="0" data-id="c11-ch6">
+          Ch 6 Linear Inequalities
+        </div>
+        <div class="topic" tabindex="0" data-id="c11-ch7">
+          Ch 7 Permutations & Combinations
+        </div>
+        <div class="topic" tabindex="0" data-id="c11-ch8">
+          Ch 8 Binomial Theorem
+        </div>
+        <div class="topic" tabindex="0" data-id="c11-ch9">
+          Ch 9 Sequences & Series
+        </div>
+        <div class="topic" tabindex="0" data-id="c11-ch10">
+          Ch 10 Straight Lines (line equations)
+        </div>
+        <div class="topic" tabindex="0" data-id="c11-ch11">
+          Ch 11 Conic Sections (circle, parabola, ellipse, hyperbola equations)
+        </div>
+        <div class="topic" tabindex="0" data-id="c11-ch12">
+          Ch 12 Introduction to 3-D Geometry (distance & section formulas)
+        </div>
+        <div class="topic" tabindex="0" data-id="c11-ch13">
+          Ch 13 Limits & Derivatives (algebraic differentiation rules)
+        </div>
+        <div class="topic" tabindex="0" data-id="c11-ch15">
+          Ch 15 Statistics
+        </div>
+        <div class="topic" tabindex="0" data-id="c11-ch16">
+          Ch 16 Probability
+        </div>
+      </div>
+    </div>
+
+    <div class="class-block" data-class="12">
+      <h2>Class 12</h2>
+      <div class="topics">
+        <div class="topic" tabindex="0" data-id="c12-ch1">
+          Ch 1 Relations & Functions (set & function algebra)
+        </div>
+        <div class="topic" tabindex="0" data-id="c12-ch2">
+          Ch 2 Inverse Trigonometric Functions
+        </div>
+        <div class="topic" tabindex="0" data-id="c12-ch3">Ch 3 Matrices</div>
+        <div class="topic" tabindex="0" data-id="c12-ch4">
+          Ch 4 Determinants
+        </div>
+        <div class="topic" tabindex="0" data-id="c12-ch5">
+          Ch 5 Continuity & Differentiability (algebraic rules)
+        </div>
+        <div class="topic" tabindex="0" data-id="c12-ch6">
+          Ch 6 Application of Derivatives
+        </div>
+        <div class="topic" tabindex="0" data-id="c12-ch10">
+          Ch 10 Vector Algebra
+        </div>
+        <div class="topic" tabindex="0" data-id="c12-ch11">
+          Ch 11 3-D Geometry (lines & planes via vectors)
+        </div>
+        <div class="topic" tabindex="0" data-id="c12-ch12">
+          Ch 12 Linear Programming
+        </div>
+        <div class="topic" tabindex="0" data-id="c12-ch13">
+          Ch 13 Probability (Bayes, random variables, distributions)
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      Tip: You can use your browser's <em>Save page</em> to keep an offline
+      copy. Progress is stored per-browser in localStorage.
+    </footer>
+
+    <script>
+      // behaviour: toggle .done on click, save state in localStorage by data-id
+      const topics = document.querySelectorAll(".topic");
+      const totalCountEl = document.getElementById("totalCount");
+      const completedCountEl = document.getElementById("completedCount");
+      const markAllBtn = document.getElementById("markAll");
+      const unmarkAllBtn = document.getElementById("unmarkAll");
+      const resetBtn = document.getElementById("reset");
+
+      function updateCounts() {
+        const total = topics.length;
+        let done = 0;
+        topics.forEach((t) => {
+          if (t.classList.contains("done")) done++;
+        });
+        totalCountEl.textContent = total;
+        completedCountEl.textContent = done;
+      }
+
+      function loadState() {
+        topics.forEach((t) => {
+          const id = t.dataset.id;
+          try {
+            const v = localStorage.getItem(id);
+            if (v === "true") t.classList.add("done");
+            else t.classList.remove("done");
+          } catch (e) {
+            /* localStorage may throw in some sandboxed contexts */
+          }
+        });
+        updateCounts();
+      }
+
+      function toggleTopic(el) {
+        const id = el.dataset.id;
+        const isDone = el.classList.toggle("done");
+        try {
+          localStorage.setItem(id, isDone ? "true" : "false");
+        } catch (e) {}
+        updateCounts();
+      }
+
+      topics.forEach((t) => {
+        t.addEventListener("click", () => toggleTopic(t));
+        t.addEventListener("keydown", (ev) => {
+          if (ev.key === "Enter" || ev.key === " ") {
+            ev.preventDefault();
+            toggleTopic(t);
+          }
+        });
+      });
+
+      markAllBtn.addEventListener("click", () => {
+        topics.forEach((t) => {
+          t.classList.add("done");
+          try {
+            localStorage.setItem(t.dataset.id, "true");
+          } catch (e) {}
+        });
+        updateCounts();
+      });
+
+      unmarkAllBtn.addEventListener("click", () => {
+        topics.forEach((t) => {
+          t.classList.remove("done");
+          try {
+            localStorage.setItem(t.dataset.id, "false");
+          } catch (e) {}
+        });
+        updateCounts();
+      });
+
+      resetBtn.addEventListener("click", () => {
+        if (!confirm("Reset all saved progress?")) return;
+        topics.forEach((t) => {
+          try {
+            localStorage.removeItem(t.dataset.id);
+          } catch (e) {}
+          t.classList.remove("done");
+        });
+        updateCounts();
+      });
+
+      // Initialize
+      loadState();
+    </script>
+  </body>
+</html>

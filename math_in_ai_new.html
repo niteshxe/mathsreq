@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mathematics Topics and Their Role in AI</title>
+    <style>
+      :root {
+        --primary: #2563eb;
+        --secondary: #4f46e5;
+        --basic: #94a3b8;
+        --moderate: #f59e0b;
+        --important: #059669;
+        --very-important: #0284c7;
+        --extremely-important: #6d28d9;
+        --bg: #f8fafc;
+      }
+      body {
+        font-family: "Segoe UI", system-ui, sans-serif;
+        line-height: 1.6;
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 20px;
+        background: var(--bg);
+        color: #1e293b;
+      }
+      h1 {
+        color: var(--primary);
+        text-align: center;
+        margin-bottom: 2rem;
+      }
+      .class-section {
+        background: white;
+        border-radius: 12px;
+        padding: 24px;
+        margin-bottom: 24px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      }
+      .class-section h2 {
+        color: var(--secondary);
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 8px;
+        margin-top: 0;
+      }
+      .topic-grid {
+        display: grid;
+        gap: 16px;
+        margin-top: 20px;
+      }
+      .topic {
+        background: #f8fafc;
+        border-radius: 8px;
+        padding: 16px;
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 16px;
+        align-items: start;
+      }
+      .importance {
+        font-size: 1.5rem;
+        grid-row: span 2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+      }
+      .topic-content {
+        flex: 1;
+      }
+      .topic h3 {
+        margin: 0 0 8px 0;
+        color: var(--primary);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .importance-tag {
+        font-size: 0.85rem;
+        padding: 3px 8px;
+        border-radius: 4px;
+        font-weight: normal;
+      }
+      .basic {
+        background: #f1f5f9;
+        color: var(--basic);
+      }
+      .moderate {
+        background: #fef3c7;
+        color: var(--moderate);
+      }
+      .important {
+        background: #dcfce7;
+        color: var(--important);
+      }
+      .very-important {
+        background: #e0f2fe;
+        color: var(--very-important);
+      }
+      .extremely-important {
+        background: #f3e8ff;
+        color: var(--extremely-important);
+      }
+      .reason {
+        color: #475569;
+        margin: 0;
+      }
+      .back-link {
+        display: inline-block;
+        margin-bottom: 20px;
+        color: var(--primary);
+        text-decoration: none;
+        padding: 8px 16px;
+        background: white;
+        border-radius: 6px;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+      }
+      .back-link:hover {
+        background: #f8fafc;
+      }
+      .legend {
+        background: white;
+        padding: 16px;
+        border-radius: 8px;
+        margin-bottom: 24px;
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #475569;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="index.html" class="back-link">← Back to Learning Resources</a>
+    <h1>Mathematics Topics and Their Importance in AI</h1>
+
+    <div class="legend">
+      <div class="legend-item">⚪ Basic: Foundation only</div>
+      <div class="legend-item">🟡 Moderate: Useful in specific areas</div>
+      <div class="legend-item">🟢 Important: Frequently used</div>
+      <div class="legend-item">🔵 Very Important: Core concept</div>
+      <div class="legend-item">🟣 Extremely Important: Critical to AI</div>
+    </div>
+
+    <div class="class-section">
+      <h2>Class 8 Mathematics</h2>
+      <div class="topic-grid">
+        <div class="topic">
+          <div class="importance">⚪</div>
+          <div class="topic-content">
+            <h3>
+              Linear Equations in One Variable
+              <span class="importance-tag basic">Basic</span>
+            </h3>
+            <p class="reason">Needed for algebraic foundation only.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">⚪</div>
+          <div class="topic-content">
+            <h3>
+              Algebraic Expressions & Identities
+              <span class="importance-tag basic">Basic</span>
+            </h3>
+            <p class="reason">
+              Useful for symbolic math and understanding formulas.
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">⚪</div>
+          <div class="topic-content">
+            <h3>
+              Factorisation <span class="importance-tag basic">Basic</span>
+            </h3>
+            <p class="reason">Helps in simplifying equations, minor use.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟢</div>
+          <div class="topic-content">
+            <h3>
+              Exponents & Powers
+              <span class="importance-tag important">Important</span>
+            </h3>
+            <p class="reason">
+              Appears in exponential growth, decay, and neural network
+              activation functions.
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟢</div>
+          <div class="topic-content">
+            <h3>
+              Introduction to Graphs
+              <span class="importance-tag important">Important</span>
+            </h3>
+            <p class="reason">
+              Basic graph understanding needed for visualizing data & functions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="class-section">
+      <h2>Class 9 Mathematics</h2>
+      <div class="topic-grid">
+        <div class="topic">
+          <div class="importance">⚪</div>
+          <div class="topic-content">
+            <h3>
+              Number Systems <span class="importance-tag basic">Basic</span>
+            </h3>
+            <p class="reason">Foundation for real numbers and computation.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">⚪</div>
+          <div class="topic-content">
+            <h3>Polynomials <span class="importance-tag basic">Basic</span></h3>
+            <p class="reason">
+              Helps understand equations and optimization, but limited direct AI
+              use.
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟢</div>
+          <div class="topic-content">
+            <h3>
+              Linear Equations in Two Variables
+              <span class="importance-tag important">Important</span>
+            </h3>
+            <p class="reason">Linear regression is based on this.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟢</div>
+          <div class="topic-content">
+            <h3>
+              Statistics <span class="importance-tag important">Important</span>
+            </h3>
+            <p class="reason">
+              Mean, variance, standard deviation — core to ML.
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟢</div>
+          <div class="topic-content">
+            <h3>
+              Probability
+              <span class="importance-tag important">Important</span>
+            </h3>
+            <p class="reason">
+              Core to data science, probabilistic models, and Bayesian AI.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="class-section">
+      <h2>Class 10 Mathematics</h2>
+      <div class="topic-grid">
+        <div class="topic">
+          <div class="importance">🟢</div>
+          <div class="topic-content">
+            <h3>
+              Pair of Linear Equations
+              <span class="importance-tag important">Important</span>
+            </h3>
+            <p class="reason">Used in solving optimization problems.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟢</div>
+          <div class="topic-content">
+            <h3>
+              Quadratic Equations
+              <span class="importance-tag important">Important</span>
+            </h3>
+            <p class="reason">Shows up in cost functions and curves.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">⚪</div>
+          <div class="topic-content">
+            <h3>
+              Arithmetic Progressions
+              <span class="importance-tag basic">Basic</span>
+            </h3>
+            <p class="reason">Foundation-level sequences only.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟡</div>
+          <div class="topic-content">
+            <h3>
+              Trigonometry <span class="importance-tag moderate">Moderate</span>
+            </h3>
+            <p class="reason">
+              Used in geometry, image processing, robotics, but not core to AI.
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🔵</div>
+          <div class="topic-content">
+            <h3>
+              Statistics
+              <span class="importance-tag very-important">Very Important</span>
+            </h3>
+            <p class="reason">
+              Foundational for data preprocessing, descriptive analytics.
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🔵</div>
+          <div class="topic-content">
+            <h3>
+              Probability
+              <span class="importance-tag very-important">Very Important</span>
+            </h3>
+            <p class="reason">
+              Used in Naive Bayes, Hidden Markov Models, etc.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="class-section">
+      <h2>Class 11 Mathematics</h2>
+      <div class="topic-grid">
+        <div class="topic">
+          <div class="importance">🟡</div>
+          <div class="topic-content">
+            <h3>
+              Trigonometric Functions
+              <span class="importance-tag moderate">Moderate</span>
+            </h3>
+            <p class="reason">Used in computer vision, signals, robotics.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">⚪</div>
+          <div class="topic-content">
+            <h3>
+              Mathematical Induction
+              <span class="importance-tag basic">Basic</span>
+            </h3>
+            <p class="reason">Useful for algorithm proofs, not core AI.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟡</div>
+          <div class="topic-content">
+            <h3>
+              Complex Numbers
+              <span class="importance-tag moderate">Moderate</span>
+            </h3>
+            <p class="reason">Useful in deep learning signal & wave domains.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟢</div>
+          <div class="topic-content">
+            <h3>
+              Linear Inequalities
+              <span class="importance-tag important">Important</span>
+            </h3>
+            <p class="reason">Optimization & constraints in ML models.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟢</div>
+          <div class="topic-content">
+            <h3>
+              Permutations & Combinations
+              <span class="importance-tag important">Important</span>
+            </h3>
+            <p class="reason">
+              Used in probability, sampling, combinatorial AI.
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">⚪</div>
+          <div class="topic-content">
+            <h3>
+              Binomial Theorem <span class="importance-tag basic">Basic</span>
+            </h3>
+            <p class="reason">
+              Minor, used in distributions (Binomial, Bernoulli).
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟢</div>
+          <div class="topic-content">
+            <h3>
+              Sequences & Series
+              <span class="importance-tag important">Important</span>
+            </h3>
+            <p class="reason">Time series, recurrent models understanding.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟡</div>
+          <div class="topic-content">
+            <h3>
+              3-D Geometry <span class="importance-tag moderate">Moderate</span>
+            </h3>
+            <p class="reason">Helps visualize vector spaces, geometry of ML.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🔵</div>
+          <div class="topic-content">
+            <h3>
+              Limits & Derivatives
+              <span class="importance-tag very-important">Very Important</span>
+            </h3>
+            <p class="reason">
+              Foundation of gradient descent and optimization.
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🔵</div>
+          <div class="topic-content">
+            <h3>
+              Statistics & Probability
+              <span class="importance-tag very-important">Very Important</span>
+            </h3>
+            <p class="reason">
+              Essential for data analysis, probabilistic models.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="class-section">
+      <h2>Class 12 Mathematics</h2>
+      <div class="topic-grid">
+        <div class="topic">
+          <div class="importance">🔵</div>
+          <div class="topic-content">
+            <h3>
+              Relations & Functions
+              <span class="importance-tag very-important">Very Important</span>
+            </h3>
+            <p class="reason">
+              Core to functional mappings in neural networks.
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟡</div>
+          <div class="topic-content">
+            <h3>
+              Inverse Trigonometric Functions
+              <span class="importance-tag moderate">Moderate</span>
+            </h3>
+            <p class="reason">Useful in geometry and signal-based AI.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟣</div>
+          <div class="topic-content">
+            <h3>
+              Matrices
+              <span class="importance-tag extremely-important"
+                >Extremely Important</span
+              >
+            </h3>
+            <p class="reason">
+              Core of neural networks (matrix multiplication = model training).
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟢</div>
+          <div class="topic-content">
+            <h3>
+              Determinants
+              <span class="importance-tag important">Important</span>
+            </h3>
+            <p class="reason">Used in linear transformations and inverses.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🔵</div>
+          <div class="topic-content">
+            <h3>
+              Continuity & Differentiability
+              <span class="importance-tag very-important">Very Important</span>
+            </h3>
+            <p class="reason">Used in backpropagation and optimization.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🔵</div>
+          <div class="topic-content">
+            <h3>
+              Application of Derivatives
+              <span class="importance-tag very-important">Very Important</span>
+            </h3>
+            <p class="reason">Gradient Descent, loss minimization.</p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟣</div>
+          <div class="topic-content">
+            <h3>
+              Vector Algebra
+              <span class="importance-tag extremely-important"
+                >Extremely Important</span
+              >
+            </h3>
+            <p class="reason">
+              Used in embeddings, feature vectors, and computer vision.
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟡</div>
+          <div class="topic-content">
+            <h3>
+              3-D Geometry <span class="importance-tag moderate">Moderate</span>
+            </h3>
+            <p class="reason">
+              Helps in understanding high-dimensional data spaces.
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟢</div>
+          <div class="topic-content">
+            <h3>
+              Linear Programming
+              <span class="importance-tag important">Important</span>
+            </h3>
+            <p class="reason">
+              Optimization problems and constraint satisfaction.
+            </p>
+          </div>
+        </div>
+        <div class="topic">
+          <div class="importance">🟣</div>
+          <div class="topic-content">
+            <h3>
+              Probability (Bayes, distributions)
+              <span class="importance-tag extremely-important"
+                >Extremely Important</span
+              >
+            </h3>
+            <p class="reason">Fundamental in statistical and Bayesian AI.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
